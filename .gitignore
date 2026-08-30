@@ -1,0 +1,61 @@
+# Build output
+bin/
+obj/
+out/
+publish/
+release/
+artifacts/
+dist/
+TestResults/
+coverage/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+*.pdb
+*.nupkg
+*.snupkg
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.log
+Thumbs.db
+.DS_Store
+
+# Local application data / databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Secrets / credentials / signing
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+credentials*.json
+secrets*.json
+
+# Release binaries belong in GitHub Releases, not the source tree
+MediaFetch-Setup.exe
+MediaFetch-*-Setup.exe
+*.msi
+*.msix
+
+# Locally downloaded build tools
+build/tools/

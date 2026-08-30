@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement to MediaFetch
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like MediaFetch to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why would this be useful?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This request is not asking MediaFetch to bypass DRM, paid-content restrictions, or access controls.
+          required: true
