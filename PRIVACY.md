@@ -1,76 +1,43 @@
-# Privacy Policy
+# Privacy
 
-_Last updated: August 30, 2026_
+_For MediaFetch 2.1.0 and later. Last changed on 1 January 2027._
 
-MediaFetch is a Windows desktop application for downloading media through bundled command-line tools such as yt-dlp and FFmpeg.
+MediaFetch has no account, no analytics and no advertising. Nothing about you or your downloads is sent to its maker.
 
-This document describes the data handled by the application itself. It does not replace the privacy policies of websites or services that you access through MediaFetch.
+## What it connects to
 
-## Data stored locally
+| To | When | What for |
+| --- | --- | --- |
+| The site a link belongs to, and the servers that site uses | When you look up or download a link, or check your sign-in | Information, pictures and the media itself. The site sees your IP address as it would in a browser, and your account if you choose to use a sign-in. |
+| GitHub | Once a day, and when you press a check or update button | The newest version of MediaFetch and of yt-dlp, and the update itself if you agree to it. GitHub sees your IP address and that MediaFetch is asking. |
 
-MediaFetch may store the following data on your computer:
+Both daily checks can be turned off in Settings. What those services do with requests is described in their own policies.
 
-- application settings
-- download history
-- source URLs associated with download history
-- output file paths
-- selected format and quality
-- timestamps and download status
-- troubleshooting logs
-- optional locally updated media tools
+## What it keeps on your computer
 
-Application data is normally stored under:
+In `%LOCALAPPDATA%\MediaFetch`:
 
-```text
-%LOCALAPPDATA%\MediaFetch
-```
+- your settings
+- the queue and the download history, including links, titles and file locations
+- logs for solving problems. Tokens and signatures in links are removed, and cookies are never written to them. Links and file locations can still appear, so read a log before you share it.
+- an updated yt-dlp, if you installed one
+- an imported sign-in, if you added one
 
-Downloaded media is stored in the folder selected by the user.
+Downloads go to the folder you choose.
 
-## Browser cookies
+## Signing in
 
-MediaFetch can optionally instruct yt-dlp to use cookies from a supported browser for content that the user can already access while signed in.
+Signing in is optional. There are two ways:
 
-MediaFetch is designed to store only the selected browser name for this feature. Cookie values are read by yt-dlp from the browser's own cookie store when needed.
+- **A cookies.txt file.** MediaFetch keeps a copy that is encrypted for your Windows account. While a download needs it, a readable copy exists in a private temporary folder and is deleted afterwards. You can remove the sign-in in Settings, and uninstalling always removes it.
+- **A browser.** Only the name of the browser is stored. Its cookies are read at the moment they are needed.
 
-Users should only use browser-cookie integration with accounts and content they are authorized to access.
+By default MediaFetch tries without your account first. Programs running under your Windows account could decrypt the stored sign-in, as they could read your browser's.
 
-## Network requests
+## Removing everything
 
-When you analyze or download a URL, yt-dlp and the relevant website or service communicate over the network as required to retrieve metadata or media.
+Uninstall MediaFetch in Windows Settings and agree to remove settings and history, or delete `%LOCALAPPDATA%\MediaFetch`. Your downloads stay where they are.
 
-Those third-party services may receive information normally included in internet requests, such as IP address, request headers, account/session information when browser cookies are used, and the requested media URL.
+## The website
 
-MediaFetch does not control how those third-party services process data.
-
-## Logs
-
-MediaFetch keeps local logs for troubleshooting.
-
-The application is designed to redact URL query parameters that appear to contain tokens or signatures before writing them to logs. Logs should still be reviewed before being shared publicly because they may contain URLs, file paths, error messages, or other environment-specific information.
-
-## Tool updates
-
-If the user chooses the optional tool-update feature, MediaFetch may contact the upstream source used to retrieve a newer yt-dlp binary and related verification information.
-
-Tool updates are optional and separate from normal application startup.
-
-## Deleting local MediaFetch data
-
-MediaFetch application data can be removed from:
-
-```text
-%LOCALAPPDATA%\MediaFetch
-```
-
-Deleting this folder can remove settings, history, logs, and optional tool updates. It does not remove media files that you downloaded to other folders.
-
-## Third-party software and services
-
-MediaFetch uses third-party software including yt-dlp, FFmpeg/FFprobe, and .NET. It can also interact with third-party websites supplied by the user.
-
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for bundled software licensing information.
-
-## Changes
-
-This policy may be updated when MediaFetch changes how it handles data. Changes should be published with the corresponding repository or release.
+The website is hosted by GitHub Pages, so GitHub sees your IP address. The page sets no cookies and loads nothing from anyone else.

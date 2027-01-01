@@ -5,8 +5,7 @@ redistributed unmodified, exactly as published by its upstream project, and each
 is verified against the publisher's own SHA-256 checksum at packaging time (see
 `prepare-tools.ps1`).
 
-The exact versions in a given build are recorded in `build/tools/tools.json` and
-copied to `release/BUNDLED_TOOLS.txt` by `build-release.ps1`.
+Settings > Engine in the app shows the exact versions.
 
 MediaFetch itself is MIT licensed (see `LICENSE`). It **invokes** the tools below
 as separate processes and does not link against, statically include, or derive
@@ -61,8 +60,7 @@ locations listed above.
 If those locations are unavailable to you, whoever distributed this copy of
 MediaFetch to you is obliged to provide the corresponding source code on
 request, for no more than the cost of physically performing the distribution.
-If you are packaging or redistributing MediaFetch yourself, replace this
-paragraph with a contact address at which you will honour that request.
+Ask at <https://github.com/dizzyguy12/MediaFetch/issues>.
 
 ---
 
@@ -84,3 +82,10 @@ paragraph with a contact address at which you will honour that request.
 * It does not bundle unofficial or third-party rebuilds of yt-dlp or FFmpeg.
 * It does not implement, include or enable any circumvention of digital rights
   management or of access controls on paid or protected content.
+
+## On the website
+
+* The typeface is Figtree, © 2022 The Figtree Project Authors, under the
+  [SIL Open Font License 1.1](site/fonts/OFL.txt).
+* Pictures from Big Buck Bunny, Sintel and Tears of Steel are © Blender
+  Foundation, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).

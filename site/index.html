@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaFetch for Windows: paste a link, keep the file</title>
+<meta name="description" content="A free Windows download manager for online video and audio. Up to 4K and beyond, eleven formats, pause and resume, and a clear view of what you get before you download.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ff8b4a">
+<link rel="canonical" href="https://dizzyguy12.github.io/MediaFetch/">
+<meta property="og:title" content="MediaFetch for Windows">
+<meta property="og:description" content="Paste a link. Keep the file.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dizzyguy12.github.io/MediaFetch/">
+<meta property="og:image" content="https://dizzyguy12.github.io/MediaFetch/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="MediaFetch, top of page">
+    <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7"/><path d="M9 12l5 5 5-5M14 6v11M8 21h12"/></svg>
+    MediaFetch
+  </a>
+  <nav aria-label="Sections">
+    <a href="#formats">Formats</a><a href="#queue">Queue</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#changelog">Changelog</a><a href="#questions">Questions</a>
+  </nav>
+  <a class="get small" href="{{download}}">Download</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="pitch">
+    <h1>Paste a link. Keep&nbsp;the&nbsp;file.</h1>
+    <p>MediaFetch saves online video and audio to your PC, in the format and quality you pick. It shows exactly what you will get before anything downloads.</p>
+    <a class="get" href="{{download}}">Download for Windows</a>
+    <p class="facts">Version {{version}}, {{size}}. Free, for 64-bit Windows 10 and 11.</p>
+  </div>
+  <svg class="arrow" viewBox="0 0 300 380" aria-hidden="true"><path d="M150 24v300M38 212l112 112 112-112"/></svg>
+  <figure class="stage">
+    <img class="window" src="img/new.webp" srcset="img/new-small.webp 1180w, img/new.webp 2360w" sizes="(max-width: 1240px) 92vw, 1120px" width="2360" height="1600"
+      alt="The MediaFetch window. A link to Big Buck Bunny is pasted, MP4 in 4K is selected, and the preview shows the source and the resulting file, both 4K at 60 frames per second, with an estimated size of 698.4 MB." fetchpriority="high">
+    <span class="tray" aria-hidden="true"></span>
+  </figure>
+</section>
+
+<section class="formats" id="formats">
+  <div class="intro">
+    <h2>Know what you get before you download</h2>
+    <p>Not every source fits every format. MediaFetch looks at the actual streams, copies them untouched when they fit, and says so when something has to be converted. Try it on a real film.</p>
+  </div>
+
+  <div class="planner" id="planner">
+    <div class="choices">
+      <div class="film"><img src="img/bunny.webp" alt="" width="254" height="142" loading="lazy"><p><strong>Big Buck Bunny</strong><br>Blender Foundation, on YouTube</p></div>
+      <fieldset id="pick-kind"><legend>Save as</legend></fieldset>
+      <fieldset id="pick-format"><legend>Format</legend></fieldset>
+      <fieldset id="pick-quality"><legend>Quality</legend></fieldset>
+    </div>
+    <div class="answer" aria-live="polite">
+      <div class="ends" aria-hidden="true"><span>Source</span><span>Your file</span></div>
+      <div id="tracks"></div>
+      <p class="verdict" id="verdict"></p>
+      <p class="note" id="note"></p>
+    </div>
+    <noscript><p>The preview needs JavaScript. The formats are listed below.</p></noscript>
+  </div>
+  <p class="source">These are the app’s own answers for this film, recorded on 1 January 2027. Sizes are its estimates.</p>
+
+  <div class="lists">
+    <div>
+      <h3>Video</h3>
+      <dl>
+        <dt>MP4</dt><dd>Plays almost everywhere</dd>
+        <dt>MKV</dt><dd>Keeps every original stream untouched</dd>
+        <dt>WebM</dt><dd>Open format for the web</dd>
+        <dt>MOV</dt><dd>For editing in Apple and Adobe apps</dd>
+      </dl>
+      <p>Every resolution the source has, from 144p to 4K and beyond.</p>
+    </div>
+    <div>
+      <h3>Audio</h3>
+      <dl>
+        <dt>Original</dt><dd>The source audio, untouched</dd>
+        <dt>MP3</dt><dd>Plays everywhere</dd>
+        <dt>M4A</dt><dd>AAC with tags, ideal for Apple devices</dd>
+        <dt>AAC</dt><dd>Raw AAC stream</dd>
+        <dt>Opus</dt><dd>Best quality for its size</dd>
+        <dt>FLAC</dt><dd>Lossless and compressed</dd>
+        <dt>WAV</dt><dd>Uncompressed, for audio editors</dd>
+      </dl>
+      <p>FLAC and WAV keep what is there. They cannot bring back what the source already lost, and MediaFetch tells you that too.</p>
+    </div>
+  </div>
+</section>
+
+<section class="queue" id="queue">
+  <div class="intro">
+    <h2>Close it halfway. Carry on tomorrow.</h2>
+    <p>Downloads run side by side, and each one can be paused, resumed or retried. What is already on disk stays there, even after a restart. Go ahead, close the window.</p>
+  </div>
+  <div class="demo" id="demo">
+    <div class="app" id="app">
+      <div class="title"><b>Queue</b><span id="speed"></span><button type="button" id="pause-all">Pause all</button><button type="button" id="close" aria-label="Close MediaFetch" title="Close MediaFetch"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11"/></svg></button></div>
+      <ul id="jobs"></ul>
+    </div>
+    <div class="closed" id="closed" hidden><p>MediaFetch is closed. The unfinished files are safe.</p><button type="button" class="get" id="reopen">Open it again</button></div>
+    <noscript><img src="img/queue-small.webp" width="1180" height="800" alt="The MediaFetch queue with one finished and two running downloads"></noscript>
+  </div>
+  <p class="source">A simulation in your browser. Nothing is downloaded.</p>
+  <ul class="also">
+    <li><strong>Many links at once.</strong> Paste a list, one per line, or drag links in.</li>
+    <li><strong>Playlists and channels.</strong> See the items and tick the ones you want.</li>
+    <li><strong>No accidental doubles.</strong> It warns when you already have a file.</li>
+    <li><strong>Searchable history.</strong> Open a file, find its folder or download it again.</li>
+  </ul>
+</section>
+
+<section class="privacy" id="privacy">
+  <h2>What leaves your computer</h2>
+  <div class="columns">
+    <div>
+      <h3>These requests, and no others</h3>
+      <p><strong>To the site you paste a link from.</strong> It sees your visit as it would in a browser, including your sign-in if you choose to use one.</p>
+      <p><strong>To GitHub, once a day.</strong> MediaFetch asks for the latest version number of itself and of its download engine, yt-dlp. Each check has its own switch in Settings.</p>
+      <p>There is no account, no analytics and no advertising, in the app or on this page.</p>
+    </div>
+    <div>
+      <h3>Your sign-in stays yours</h3>
+      <p>Some media needs your account. You can import a cookies.txt file, which is encrypted for your Windows account, or let MediaFetch read a browser. It tries without your account first, and cookies never appear in its logs.</p>
+      <p>Chrome, Edge and Brave usually refuse to share cookies with other apps. With those, use the file.</p>
+    </div>
+    <div>
+      <h3>What it does not do</h3>
+      <p>It does not break DRM, so films from paid streaming services are out of reach. It does not get you into anything your own account cannot open.</p>
+      <p>Download only what you own or are allowed to keep. That part is up to you.</p>
+    </div>
+  </div>
+  <p><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/PRIVACY.md">Read the full privacy policy</a></p>
+</section>
+
+<section class="install" id="install">
+  <div>
+    <h2>Installed in about a minute</h2>
+    <ol>
+      <li><strong><a href="{{download}}">Download MediaFetch-Setup.exe</a>.</strong> Everything it needs is inside.</li>
+      <li><strong>Open it.</strong> Windows may say it protected your PC, because the installer does not carry a paid signature yet. Choose <em>More info</em>, then <em>Run anyway</em>.</li>
+      <li><strong>Press Install.</strong> No administrator rights, no extra software. An older MediaFetch is updated, with your settings and history kept.</li>
+    </ol>
+    <details>
+      <summary>Check that the download is genuine</summary>
+      <p>Run this in PowerShell, in the folder you downloaded to:</p>
+      <pre tabindex="0"><code>(Get-FileHash .\MediaFetch-Setup.exe).Hash</code></pre>
+      <p>For version {{version}} the answer is:</p>
+      <pre tabindex="0"><code>{{sha}}</code></pre>
+    </details>
+  </div>
+  <figure>
+    <img src="img/setup.webp" width="820" height="520" loading="lazy" alt="The MediaFetch installer with an Install button and an Options button">
+    <figcaption>
+      <dl class="needs">
+        <dt>Windows</dt><dd>10 (version 1903 or later) or 11, 64-bit</dd>
+        <dt>Disk space</dt><dd>400 MB, twice that during an update</dd>
+        <dt>Internet</dt><dd>For downloads, not for installing</dd>
+      </dl>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="changelog" id="changelog">
+  <h2>What has changed</h2>
+  <div class="versions">{{changelog}}</div>
+</section>
+
+<section class="questions" id="questions">
+  <h2>Questions</h2>
+  <div>
+    <details><summary>Which sites work?</summary><p>YouTube, Vimeo, SoundCloud and many more: whatever <a href="https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md">yt-dlp supports</a>, plus direct links to media files. Sites change all the time, so one can stop working for a while. Updating the engine in Settings usually fixes that.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. No trial, no paid version, no ads, nothing bundled with the installer.</p></details>
+    <details><summary>A site asks me to sign in. What now?</summary><p>MediaFetch says so and takes you to Settings. Import a cookies.txt file from a browser where you are signed in, or pick Firefox. Failed downloads can then be retried. Sign-ins expire after a while, and you will be told when that happens.</p></details>
+    <details><summary>Why is one file converted and another not?</summary><p>A format only holds certain kinds of video and sound. If the source fits, it is copied as it is, which is quick and loses nothing. If not, it is converted, which takes longer and cannot add quality. Choose MKV to avoid converting video altogether.</p></details>
+    <details><summary>Will a higher MP3 bitrate sound better?</summary><p>Not if the source is lower. A 128 kbps source saved at 320 kbps only makes a bigger file. Choose Original to keep the sound exactly as it is.</p></details>
+    <details><summary>How do updates work?</summary><p>MediaFetch shows what is new and installs it when you agree. The download is checked first, and your old version is kept until the new one has started correctly. If that fails, the old one is put back.</p></details>
+    <details><summary>How do I remove it?</summary><p>In Windows, open Settings, then Apps, and choose MediaFetch. Your downloads stay. You are asked whether to remove settings and history as well.</p></details>
+    <details><summary>Is there a version for Mac, Linux or phones?</summary><p>No, only for 64-bit Windows.</p></details>
+    <details><summary>Something is broken. Where can I tell you?</summary><p><a href="https://github.com/dizzyguy12/MediaFetch/issues/new/choose">Report it on GitHub</a>. In MediaFetch, Settings has a button that copies diagnostics without links, names or sign-in data.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="last">
+    <p>Paste a link.<br>Keep the file.</p>
+    <a class="get" href="{{download}}">Download for Windows</a>
+  </div>
+  <span class="tray" aria-hidden="true"></span>
+  <div class="fine">
+    <p>MediaFetch is built on <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> and <a href="https://ffmpeg.org/">FFmpeg</a> and is not affiliated with them or with any site it downloads from. Pictures from Big Buck Bunny, Sintel and Tears of Steel: © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+    <p><a href="https://github.com/dizzyguy12/MediaFetch/releases">All versions</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/LICENSE">Licence</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/SECURITY.md">Security</a></p>
+  </div>
+</footer>
+<script src="page.js" type="module"></script>
+</body>
+</html>

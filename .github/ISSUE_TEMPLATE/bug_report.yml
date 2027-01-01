@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: MediaFetch version
-      placeholder: "1.0.0"
+      placeholder: "See Settings, for example 2.1.0"
     validations:
       required: true
 
@@ -44,25 +44,17 @@ body:
     validations:
       required: true
 
-  - type: dropdown
+  - type: input
     id: mode
     attributes:
-      label: Download mode
-      options:
-        - Not related to a download
-        - MP4 — Video + Audio
-        - Video Only — No Audio
-        - Audio — Best Original
-        - MP3 — Audio
-        - Advanced/custom format
-    validations:
-      required: true
+      label: Format and quality you chose
+      placeholder: "MP4, 1080p (leave empty if it is not about a download)"
 
   - type: textarea
     id: logs
     attributes:
-      label: Relevant logs
-      description: Remove private URLs, local paths, tokens, cookies, or other sensitive data first.
+      label: Diagnostics or logs
+      description: Settings has a "Copy diagnostics" button, which is safe to paste. From logs, remove private URLs, local paths, tokens, cookies, or other sensitive data first.
       render: text
 
   - type: checkboxes
