@@ -3,20 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediaFetch for Windows: paste a link, keep the file</title>
-<meta name="description" content="A free Windows download manager for online video and audio. Up to 4K and beyond, eleven formats, pause and resume, and a clear view of what you get before you download.">
+<title>MediaFetch: free video and audio downloader for Windows</title>
+<meta name="description" content="Free video downloader for Windows 10 and 11. Save 4K video or audio as MP3, M4A or FLAC, and see what you get before you download. No ads, no account.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#ff8b4a">
 <link rel="canonical" href="https://dizzyguy12.github.io/MediaFetch/">
-<meta property="og:title" content="MediaFetch for Windows">
-<meta property="og:description" content="Paste a link. Keep the file.">
+<meta property="og:site_name" content="MediaFetch">
+<meta property="og:title" content="MediaFetch: free video and audio downloader for Windows">
+<meta property="og:description" content="Paste a link, see exactly what you will get, keep the file. No ads, no account.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dizzyguy12.github.io/MediaFetch/">
 <meta property="og:image" content="https://dizzyguy12.github.io/MediaFetch/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paste a link. Keep the file. The MediaFetch window below the headline.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{{data}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +41,7 @@
 <section class="hero" id="top">
   <div class="pitch">
     <h1>Paste a link. Keep&nbsp;the&nbsp;file.</h1>
-    <p>MediaFetch saves online video and audio to your PC, in the format and quality you pick. It shows exactly what you will get before anything downloads.</p>
+    <p>MediaFetch is a free video and audio downloader for Windows. It shows exactly what you will get before anything downloads.</p>
     <a class="get" href="{{download}}">Download for Windows</a>
     <p class="facts">Version {{version}}, {{size}}. Free, for 64-bit Windows 10 and 11.</p>
   </div>
@@ -69,7 +74,7 @@
     </div>
     <noscript><p>The preview needs JavaScript. The formats are listed below.</p></noscript>
   </div>
-  <p class="source">These are the app’s own answers for this film, recorded on 1 January 2027. Sizes are its estimates.</p>
+  <p class="source">These are the app’s own answers for this film, recorded on 1 January 2027. Sizes are its estimates. Not sure what to pick? <a href="guides/which-format.html">Compare the formats</a>.</p>
 
   <div class="lists">
     <div>
@@ -181,7 +186,7 @@
   <div>
     <details><summary>Which sites work?</summary><p>YouTube, Vimeo, SoundCloud and many more: whatever <a href="https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md">yt-dlp supports</a>, plus direct links to media files. Sites change all the time, so one can stop working for a while. Updating the engine in Settings usually fixes that.</p></details>
     <details><summary>Is it really free?</summary><p>Yes. No trial, no paid version, no ads, nothing bundled with the installer.</p></details>
-    <details><summary>A site asks me to sign in. What now?</summary><p>MediaFetch says so and takes you to Settings. Import a cookies.txt file from a browser where you are signed in, or pick Firefox. Failed downloads can then be retried. Sign-ins expire after a while, and you will be told when that happens.</p></details>
+    <details><summary>A site asks me to sign in. What now?</summary><p>MediaFetch says so and takes you to Settings. Import a cookies.txt file from a browser where you are signed in, or pick Firefox. Failed downloads can then be retried. Sign-ins expire after a while, and you will be told when that happens. <a href="guides/not-a-bot.html">What the “not a bot” message on YouTube means</a></p></details>
     <details><summary>Why is one file converted and another not?</summary><p>A format only holds certain kinds of video and sound. If the source fits, it is copied as it is, which is quick and loses nothing. If not, it is converted, which takes longer and cannot add quality. Choose MKV to avoid converting video altogether.</p></details>
     <details><summary>Will a higher MP3 bitrate sound better?</summary><p>Not if the source is lower. A 128 kbps source saved at 320 kbps only makes a bigger file. Choose Original to keep the sound exactly as it is.</p></details>
     <details><summary>How do updates work?</summary><p>MediaFetch shows what is new and installs it when you agree. The download is checked first, and your old version is kept until the new one has started correctly. If that fails, the old one is put back.</p></details>
@@ -200,7 +205,7 @@
   <span class="tray" aria-hidden="true"></span>
   <div class="fine">
     <p>MediaFetch is built on <a href="https://github.com/yt-dlp/yt-dlp">yt-dlp</a> and <a href="https://ffmpeg.org/">FFmpeg</a> and is not affiliated with them or with any site it downloads from. Pictures from Big Buck Bunny, Sintel and Tears of Steel: © Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
-    <p><a href="https://github.com/dizzyguy12/MediaFetch/releases">All versions</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/LICENSE">Licence</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/SECURITY.md">Security</a></p>
+    <p><a href="guides/which-format.html">Which format?</a><a href="guides/not-a-bot.html">“Not a bot” message</a><a href="https://github.com/dizzyguy12/MediaFetch/releases">All versions</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/LICENSE">Licence</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/THIRD_PARTY_NOTICES.md">Third-party notices</a><a href="https://github.com/dizzyguy12/MediaFetch/blob/main/SECURITY.md">Security</a></p>
   </div>
 </footer>
 <script src="page.js" type="module"></script>

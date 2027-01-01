@@ -1,27 +1,31 @@
-name: Feature request
-description: Suggest an improvement to MediaFetch
-title: "[Feature] "
-labels:
-  - enhancement
+name: An idea
+description: Something MediaFetch should do, or do better
+title: "[Idea] "
+labels: [enhancement]
 body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The situation matters more than the solution.
+      placeholder: I save a lecture every week and have to rename each file by hand...
+    validations:
+      required: true
   - type: textarea
     id: idea
     attributes:
-      label: What would you like MediaFetch to do?
+      label: What should MediaFetch do?
     validations:
       required: true
-
   - type: textarea
-    id: reason
+    id: now
     attributes:
-      label: Why would this be useful?
-    validations:
-      required: true
-
+      label: How do you manage today?
+      description: Another program, a workaround, or not at all.
   - type: checkboxes
     id: scope
     attributes:
       label: Scope
       options:
-        - label: This request is not asking MediaFetch to bypass DRM, paid-content restrictions, or access controls.
+        - label: This is not about getting around DRM, paid content or other access restrictions.
           required: true

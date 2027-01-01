@@ -1,2 +1,11 @@
-blank_issues_enabled: true
-contact_links: []
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and answers
+    url: https://dizzyguy12.github.io/MediaFetch/#questions
+    about: Sites, sign-in, formats, updates and removal
+  - name: YouTube says "Sign in to confirm you're not a bot"
+    url: https://dizzyguy12.github.io/MediaFetch/guides/not-a-bot.html
+    about: What it means and what helps
+  - name: Security problem
+    url: https://github.com/dizzyguy12/MediaFetch/security/policy
+    about: Please do not report these in public

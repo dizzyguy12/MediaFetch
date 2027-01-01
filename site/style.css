@@ -187,3 +187,18 @@ footer > * { max-width: 1240px; margin-inline: auto; }
   .reel { padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+/* Guides and the page that is not there */
+.guide { max-width: 1240px; margin: 0 auto; padding: clamp(56px, 8vw, 112px) var(--edge) var(--gap); }
+@media (min-width: 1384px) { .guide { padding-inline: 0; } }
+.guide > * { max-width: 42rem; }
+.guide h1 { max-width: 15ch; font-size: clamp(2.6rem, 6.4vw, 5.5rem); }
+.guide h2 { font-size: clamp(1.6rem, 2.6vw, 2.125rem); letter-spacing: -0.025em; line-height: 1.15; margin: 2.2em 0 0.6em; }
+.guide .lead { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.45; margin-top: 32px; }
+.guide p + p { margin-top: 1em; }
+.guide p + dl { margin-top: 1.2em; }
+.guide dt { font-weight: 800; float: left; clear: left; width: 5.5rem; } .guide dd { padding-left: 5.5rem; margin-bottom: 14px; }
+.guide .wide { max-width: 60rem; overflow-x: auto; margin: 28px 0; background: var(--white); border-radius: 16px; padding: 10px 24px; }
+table { border-collapse: collapse; width: 100%; min-width: 38rem; } th, td { text-align: left; padding: 13px 20px 13px 0; } th { font-weight: 650; color: var(--muted); } td:first-child { font-weight: 750; } td:last-child { font-variant-numeric: tabular-nums; }
+tbody tr { border-top: 2px solid var(--mist); }
+.lost { min-height: 100vh; background: var(--tangerine); color: var(--bark); padding: clamp(60px, 16vh, 180px) var(--edge); } .lost p { font-size: 1.25rem; margin: 24px 0 32px; }

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube says “Sign in to confirm you’re not a bot”: what it means</title>
+<meta name="description" content="Why YouTube asks download tools to sign in, what usually makes it stop, and how to use your own account safely if it does not.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'none'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ff8b4a">
+<link rel="canonical" href="https://dizzyguy12.github.io/MediaFetch/guides/not-a-bot.html">
+<meta property="og:site_name" content="MediaFetch">
+<meta property="og:title" content="YouTube says “Sign in to confirm you’re not a bot”: what it means">
+<meta property="og:description" content="Why YouTube asks download tools to sign in, what usually makes it stop, and how to use your own account safely if it does not.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dizzyguy12.github.io/MediaFetch/guides/not-a-bot.html">
+<meta property="og:image" content="https://dizzyguy12.github.io/MediaFetch/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{header}}
+<main id="main" class="guide">
+<h1>“Sign in to confirm you’re not a bot”</h1>
+<p class="lead">YouTube shows this when it is not sure that requests from your connection come from a person. It is about your connection, not about the video or your PC.</p>
+
+<h2>Try these first</h2>
+<ol>
+<li><strong>Wait.</strong> The check tends to appear after many requests in a short time, and it often goes away by itself after a while.</li>
+<li><strong>Turn off a VPN or proxy.</strong> Many people share those addresses, which makes them look less like one person.</li>
+<li><strong>Update the download engine.</strong> In MediaFetch: Settings, Download engine, Check for updates. YouTube changes often, and the engine is updated to keep up.</li>
+<li><strong>Download less at once.</strong> Long playlists mean many requests in a row.</li>
+</ol>
+
+<h2>If it keeps asking</h2>
+<p>You can let MediaFetch use your own sign-in. It then asks YouTube as you, for videos your account may watch. MediaFetch shows a <strong>Set up sign-in</strong> button next to the message and offers two ways:</p>
+<dl>
+<dt>File</dt><dd>Export a cookies.txt file for youtube.com from a browser where you are signed in, and import it. MediaFetch encrypts its copy for your Windows account. Delete the exported file afterwards: whoever has it can use your account.</dd>
+<dt>Firefox</dt><dd>MediaFetch can read the sign-in from Firefox directly. Chrome, Edge and Brave usually refuse to share it with other programs.</dd>
+</dl>
+
+<h2>Before you use your account</h2>
+<p>The makers of yt-dlp, the engine inside MediaFetch, <a href="https://github.com/yt-dlp/yt-dlp/wiki/Extractors">warn that YouTube can suspend accounts</a> used with download tools, for a time or for good. Keep it to a few videos, or use a second account you could do without. MediaFetch tries without your account first and only uses it when a site asks, unless you change that.</p>
+<p>A sign-in does not open anything your account cannot open, and it does not change what you are allowed to keep. Download only what you own or have permission for.</p>
+</main>
+{{footer}}
+</body>
+</html>

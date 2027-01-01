@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP4, MKV, WebM or MOV: which format to choose for a download</title>
+<meta name="description" content="MP4 plays everywhere, MKV keeps every stream untouched, WebM is small, MOV is for editing. What each choice did to the same 4K film, with sizes.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'none'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ff8b4a">
+<link rel="canonical" href="https://dizzyguy12.github.io/MediaFetch/guides/which-format.html">
+<meta property="og:site_name" content="MediaFetch">
+<meta property="og:title" content="MP4, MKV, WebM or MOV: which format to choose for a download">
+<meta property="og:description" content="MP4 plays everywhere, MKV keeps every stream untouched, WebM is small, MOV is for editing. What each choice did to the same 4K film, with sizes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dizzyguy12.github.io/MediaFetch/guides/which-format.html">
+<meta property="og:image" content="https://dizzyguy12.github.io/MediaFetch/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{{header}}
+<main id="main" class="guide">
+<h1>MP4, MKV, WebM or MOV?</h1>
+<p class="lead">Take MP4 if you just want it to play. Take MKV if you want the source kept as it is. The rest of this page is for when neither is enough.</p>
+
+<h2>A format is a box, not a quality</h2>
+<p>MP4, MKV, WebM and MOV are containers. The picture inside is stored with a codec such as H.264, VP9 or AV1, and each box only accepts some of them. If what the site offers fits the box you chose, it can be copied without losing anything. If it does not fit, it has to be converted: that takes longer and can only keep the quality or lower it, never raise it.</p>
+
+<h2>The same film, four boxes</h2>
+<p>This is what MediaFetch answered for Big Buck Bunny on YouTube, recorded on 1 January 2027. Other videos give other numbers, but the pattern is typical.</p>
+<div class="wide"><table>
+<thead><tr><th>You choose</th><th>Picture</th><th>Sound</th><th>What happens</th><th>Size</th></tr></thead>
+<tbody>
+<tr><td>MP4, 4K</td><td>AV1</td><td>AAC</td><td>Copied</td><td>698.4 MB</td></tr>
+<tr><td>MKV, 4K</td><td>AV1</td><td>AAC</td><td>Copied</td><td>698.4 MB</td></tr>
+<tr><td>WebM, 4K</td><td>AV1</td><td>Opus</td><td>Copied</td><td>678.8 MB</td></tr>
+<tr><td>MOV, 4K</td><td>AV1 to H.264</td><td>AAC</td><td><strong>Picture converted</strong></td><td>Known afterwards</td></tr>
+<tr><td>MP4, 1080p</td><td>H.264</td><td>AAC</td><td>Copied</td><td>574.8 MB</td></tr>
+<tr><td>MKV, 1080p</td><td>AV1</td><td>AAC</td><td>Copied</td><td>159 MB</td></tr>
+</tbody></table></div>
+<p>Look at the last two rows. Both are 1080p and both are copies. The MP4 is more than three times as large because MediaFetch prefers H.264 there, which old televisions and editing programs can play. The MKV takes the newer AV1, which needs far less space and a more recent player.</p>
+
+<h2>Which one to take</h2>
+<dl>
+<dt>MP4</dt><dd>Phones, televisions, sharing with others. Up to 1080p it usually contains H.264, which plays nearly everywhere. Above that, sites often offer only VP9 or AV1, which needs a newer device.</dd>
+<dt>MKV</dt><dd>Keeping an archive on a computer. It accepts every codec, so nothing has to be converted. Some televisions and editors do not open it.</dd>
+<dt>WebM</dt><dd>Web pages, and small files with open codecs. Not for most editing programs.</dd>
+<dt>MOV</dt><dd>Final Cut, Premiere and other editors. Above 1080p the picture often has to be converted first.</dd>
+</dl>
+
+<h2>And for sound</h2>
+<p>Choose <strong>Original</strong> to keep the sound exactly as the site has it. <strong>MP3</strong> plays on everything but is nearly always a conversion. A higher bitrate than the source makes the file larger, not better. <strong>FLAC</strong> and <strong>WAV</strong> lose nothing further, but they cannot bring back what the source already threw away.</p>
+<p>MediaFetch shows all of this for your own link before it downloads anything, and says when something will be converted. <a href="../#formats">Try it on the front page</a>.</p>
+</main>
+{{footer}}
+</body>
+</html>

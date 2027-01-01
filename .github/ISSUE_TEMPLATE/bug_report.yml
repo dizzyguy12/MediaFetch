@@ -1,68 +1,67 @@
-name: Bug report
-description: Report a reproducible problem in MediaFetch
+name: Something does not work
+description: A download fails, the app misbehaves, or the installer has a problem
 title: "[Bug] "
-labels:
-  - bug
+labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug. Do not include cookies, account tokens, private URLs, passwords, or other secrets.
-
-  - type: input
-    id: version
+        Thank you for taking the time. Please leave out cookies, passwords and private links.
+        **If one site stopped working,** first update the engine in Settings, Download engine. That often fixes it.
+  - type: dropdown
+    id: area
     attributes:
-      label: MediaFetch version
-      placeholder: "See Settings, for example 2.1.0"
+      label: What is it about?
+      options:
+        - Reading a link
+        - Downloading or converting
+        - Queue or history
+        - Sign-in
+        - Installing, updating or removing
+        - Something else
     validations:
       required: true
-
-  - type: input
-    id: windows
-    attributes:
-      label: Windows version
-      placeholder: "Windows 11 24H2"
-    validations:
-      required: true
-
   - type: textarea
     id: problem
     attributes:
-      label: What happened?
-      description: Describe the problem and what you expected instead.
+      label: What happened, and what did you expect?
+      placeholder: I chose MP4 in 1080p and pressed Download. It stopped at 40% and said...
     validations:
       required: true
-
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: How can we see it ourselves?
       placeholder: |
-        1. Open MediaFetch
-        2. Paste a link
+        1. Paste ...
+        2. Choose ...
         3. ...
     validations:
       required: true
-
   - type: input
-    id: mode
+    id: site
     attributes:
-      label: Format and quality you chose
-      placeholder: "MP4, 1080p (leave empty if it is not about a download)"
-
+      label: Which site, and a public link if you can share one
+      placeholder: "https://..."
   - type: textarea
-    id: logs
+    id: diagnostics
     attributes:
-      label: Diagnostics or logs
-      description: Settings has a "Copy diagnostics" button, which is safe to paste. From logs, remove private URLs, local paths, tokens, cookies, or other sensitive data first.
+      label: Diagnostics
+      description: In MediaFetch, open Settings and press "Copy diagnostics", then paste here. It contains the versions, and no links, names or sign-in data.
       render: text
-
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: If it helps. Check that nothing private is visible.
   - type: checkboxes
     id: checks
     attributes:
-      label: Checklist
+      label: Before you send it
       options:
-        - label: I removed sensitive/private information from anything I pasted.
+        - label: I use the latest version of MediaFetch.
           required: true
-        - label: I checked that I am using the latest public MediaFetch release.
+        - label: I removed everything private.
           required: true

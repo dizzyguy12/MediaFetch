@@ -5,6 +5,8 @@ on:
     branches: [main]
   # The release command starts this. A release cannot do it itself, because only main may publish the site.
   workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * 1'   # Also once a week, so a release changed by hand cannot leave the site behind for long.
 
 permissions:
   contents: read
@@ -30,3 +32,14 @@ jobs:
           path: dist
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Check that release, download and website agree
+        run: |
+          for try in 1 2 3 4 5 6; do
+            curl -sf "https://dizzyguy12.github.io/MediaFetch/latest.json?$RANDOM" > live.json && cmp -s live.json dist/latest.json && break
+            sleep 10
+          done
+          cmp live.json dist/latest.json
+          # GitHub computes this checksum itself. Downloading the installer here would inflate its download count.
+          gh api repos/$GITHUB_REPOSITORY/releases/latest --jq '.assets[] | select(.name == "MediaFetch-Setup.exe") | .digest' | grep -qx "sha256:$(jq -r .sha256 live.json)"
+        env:
+          GH_TOKEN: ${{ github.token }}

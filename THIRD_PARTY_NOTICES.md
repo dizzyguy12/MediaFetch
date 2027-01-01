@@ -89,3 +89,5 @@ Ask at <https://github.com/dizzyguy12/MediaFetch/issues>.
   [SIL Open Font License 1.1](site/fonts/OFL.txt).
 * Pictures from Big Buck Bunny, Sintel and Tears of Steel are © Blender
   Foundation, under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+* Pictures in this repository also show Cosmos Laundromat and Spring, © Blender
+  Foundation, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
