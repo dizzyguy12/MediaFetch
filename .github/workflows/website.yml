@@ -3,8 +3,7 @@ name: Website
 on:
   push:
     branches: [main]
-  release:
-    types: [published]
+  # The release command starts this. A release cannot do it itself, because only main may publish the site.
   workflow_dispatch:
 
 permissions:

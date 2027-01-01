@@ -23,7 +23,7 @@ The installer is not signed yet, so Windows may warn you. Choose **More info**, 
 
 It holds the website, the documents and the published installers. The source code of the app is not public.
 
-The website is in `site/`. `node build.mjs --serve` shows it on your own computer, with version and changelog taken from the latest release. Pushing to `main` or publishing a release puts it online.
+The website is in `site/`. `node build.mjs --serve` shows it on your own computer, with version and changelog taken from the latest release. Pushing to `main` puts it online, and so does every new release.
 
 ## Fair use
 
